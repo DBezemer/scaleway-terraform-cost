@@ -1,0 +1,753 @@
+{
+ "format_version": "1.2",
+ "resource_changes": [
+  {
+   "address": "scaleway_instance_server.web[0]",
+   "mode": "managed",
+   "type": "scaleway_instance_server",
+   "name": "web",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "update"
+    ],
+    "before": {
+     "additional_volume_ids": null,
+     "admin_password_encryption_ssh_key_id": null,
+     "boot_type": "local",
+     "enable_dynamic_ip": false,
+     "image": "ubuntu_jammy",
+     "ip_id": null,
+     "ip_ids": null,
+     "placement_group_id": null,
+     "private_network": [],
+     "protected": false,
+     "replace_on_type_change": false,
+     "root_volume": [
+      {
+       "boot": false,
+       "delete_on_termination": true,
+       "sbs_iops": 5000,
+       "size_in_gb": 40,
+       "volume_type": "sbs_volume"
+      }
+     ],
+     "tags": null,
+     "timeouts": null,
+     "type": "PRO2-S",
+     "id": "fr-par-1/1111",
+     "zone": "fr-par-1"
+    },
+    "after": {
+     "additional_volume_ids": null,
+     "admin_password_encryption_ssh_key_id": null,
+     "boot_type": "local",
+     "enable_dynamic_ip": false,
+     "image": "ubuntu_jammy",
+     "ip_id": null,
+     "ip_ids": null,
+     "placement_group_id": null,
+     "private_network": [],
+     "protected": false,
+     "replace_on_type_change": false,
+     "root_volume": [
+      {
+       "boot": false,
+       "delete_on_termination": true,
+       "sbs_iops": 5000,
+       "size_in_gb": 40,
+       "volume_type": "sbs_volume"
+      }
+     ],
+     "tags": null,
+     "timeouts": null,
+     "type": "PRO2-M",
+     "id": "fr-par-1/1111",
+     "zone": "fr-par-1"
+    },
+    "after_unknown": {}
+   },
+   "index": 0
+  },
+  {
+   "address": "scaleway_instance_server.web[1]",
+   "mode": "managed",
+   "type": "scaleway_instance_server",
+   "name": "web",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "delete"
+    ],
+    "before": {
+     "additional_volume_ids": null,
+     "admin_password_encryption_ssh_key_id": null,
+     "boot_type": "local",
+     "enable_dynamic_ip": false,
+     "image": "ubuntu_jammy",
+     "ip_id": null,
+     "ip_ids": null,
+     "placement_group_id": null,
+     "private_network": [],
+     "protected": false,
+     "replace_on_type_change": false,
+     "root_volume": [
+      {
+       "boot": false,
+       "delete_on_termination": true,
+       "sbs_iops": 5000,
+       "size_in_gb": 40,
+       "volume_type": "sbs_volume"
+      }
+     ],
+     "tags": null,
+     "timeouts": null,
+     "type": "PRO2-S",
+     "id": "fr-par-1/2222",
+     "zone": "fr-par-1"
+    },
+    "after": null,
+    "after_unknown": {}
+   },
+   "index": 1
+  },
+  {
+   "address": "scaleway_rdb_instance.db",
+   "mode": "managed",
+   "type": "scaleway_rdb_instance",
+   "name": "db",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "no-op"
+    ],
+    "before": {
+     "clone_from": null,
+     "encryption_at_rest": null,
+     "engine": "PostgreSQL-16",
+     "init_settings": null,
+     "is_ha_cluster": true,
+     "load_balancer": [],
+     "name": "db",
+     "node_type": "DB-PRO2-XXS",
+     "password": "Placeholder-N0t-A-Secret!",
+     "password_wo": null,
+     "password_wo_version": null,
+     "private_network": [],
+     "public_exposition": true,
+     "snapshot_id": null,
+     "tags": null,
+     "timeouts": null,
+     "user_name": "admin",
+     "volume_size_in_gb": 50,
+     "volume_type": "sbs_5k",
+     "id": "fr-par/3333",
+     "region": "fr-par"
+    },
+    "after": {
+     "clone_from": null,
+     "encryption_at_rest": null,
+     "engine": "PostgreSQL-16",
+     "init_settings": null,
+     "is_ha_cluster": true,
+     "load_balancer": [],
+     "name": "db",
+     "node_type": "DB-PRO2-XXS",
+     "password": "Placeholder-N0t-A-Secret!",
+     "password_wo": null,
+     "password_wo_version": null,
+     "private_network": [],
+     "public_exposition": true,
+     "snapshot_id": null,
+     "tags": null,
+     "timeouts": null,
+     "user_name": "admin",
+     "volume_size_in_gb": 50,
+     "volume_type": "sbs_5k",
+     "id": "fr-par/3333",
+     "region": "fr-par"
+    },
+    "after_unknown": {}
+   }
+  },
+  {
+   "address": "scaleway_k8s_pool.default",
+   "mode": "managed",
+   "type": "scaleway_k8s_pool",
+   "name": "default",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "update"
+    ],
+    "before": {
+     "autohealing": false,
+     "autoscaling": true,
+     "container_runtime": "containerd",
+     "kubelet_args": null,
+     "labels": null,
+     "max_size": 6,
+     "min_size": 3,
+     "name": "default",
+     "node_type": "PRO2-XS",
+     "placement_group_id": null,
+     "public_ip_disabled": false,
+     "size": 3,
+     "startup_taints": [],
+     "tags": null,
+     "taints": [],
+     "timeouts": null,
+     "user_data": null,
+     "wait_for_pool_ready": true,
+     "id": "fr-par/4444",
+     "region": "fr-par",
+     "root_volume_type": "sbs_5k",
+     "root_volume_size_in_gb": 20
+    },
+    "after": {
+     "autohealing": false,
+     "autoscaling": true,
+     "container_runtime": "containerd",
+     "kubelet_args": null,
+     "labels": null,
+     "max_size": 6,
+     "min_size": 3,
+     "name": "default",
+     "node_type": "PRO2-XS",
+     "placement_group_id": null,
+     "public_ip_disabled": false,
+     "size": 5,
+     "startup_taints": [],
+     "tags": null,
+     "taints": [],
+     "timeouts": null,
+     "user_data": null,
+     "wait_for_pool_ready": true,
+     "id": "fr-par/4444",
+     "region": "fr-par",
+     "root_volume_type": "sbs_5k",
+     "root_volume_size_in_gb": 20
+    },
+    "after_unknown": {}
+   }
+  },
+  {
+   "address": "scaleway_lb.lb",
+   "mode": "managed",
+   "type": "scaleway_lb",
+   "name": "lb",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "delete",
+     "create"
+    ],
+    "before": {
+     "assign_flexible_ip": null,
+     "assign_flexible_ipv6": null,
+     "description": null,
+     "external_private_networks": false,
+     "ip_ids": [
+      "fr-par-1/6666"
+     ],
+     "release_ip": null,
+     "ssl_compatibility_level": "ssl_compatibility_level_intermediate",
+     "tags": null,
+     "timeouts": null,
+     "type": "LB-S",
+     "id": "fr-par-1/5555",
+     "zone": "fr-par-1"
+    },
+    "after": {
+     "assign_flexible_ip": null,
+     "assign_flexible_ipv6": null,
+     "description": null,
+     "external_private_networks": false,
+     "ip_ids": [
+      "fr-par-1/6666"
+     ],
+     "release_ip": null,
+     "ssl_compatibility_level": "ssl_compatibility_level_intermediate",
+     "tags": null,
+     "timeouts": null,
+     "type": "LB-GP-M",
+     "id": null,
+     "zone": "fr-par-1"
+    },
+    "after_unknown": {}
+   }
+  },
+  {
+   "address": "module.extra.scaleway_instance_server.app[0]",
+   "mode": "managed",
+   "type": "scaleway_instance_server",
+   "name": "app",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "type": "DEV1-S",
+     "zone": "nl-ams-1",
+     "root_volume": [
+      {
+       "volume_type": "l_ssd",
+       "size_in_gb": 20
+      }
+     ],
+     "state": "started"
+    },
+    "after_unknown": {}
+   },
+   "module_address": "module.extra"
+  },
+  {
+   "address": "module.extra.scaleway_instance_server.old",
+   "mode": "managed",
+   "type": "scaleway_instance_server",
+   "name": "old",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "forget"
+    ],
+    "before": {
+     "type": "DEV1-M",
+     "zone": "nl-ams-1",
+     "root_volume": [
+      {
+       "volume_type": "l_ssd",
+       "size_in_gb": 20
+      }
+     ],
+     "state": "started"
+    },
+    "after": null,
+    "after_unknown": {}
+   },
+   "module_address": "module.extra"
+  },
+  {
+   "address": "aws_s3_bucket.logs",
+   "mode": "managed",
+   "type": "aws_s3_bucket",
+   "name": "logs",
+   "provider_name": "registry.terraform.io/hashicorp/aws",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "bucket": "x"
+    },
+    "after_unknown": {}
+   }
+  },
+  {
+   "address": "data.scaleway_instance_image.ubuntu",
+   "mode": "data",
+   "type": "scaleway_instance_image",
+   "name": "ubuntu",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "read"
+    ],
+    "before": null,
+    "after": {
+     "name": "ubuntu"
+    },
+    "after_unknown": {}
+   }
+  },
+  {
+   "address": "scaleway_unicorn_thing.x",
+   "mode": "managed",
+   "type": "scaleway_unicorn_thing",
+   "name": "x",
+   "provider_name": "registry.terraform.io/scaleway/scaleway",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "name": "x"
+    },
+    "after_unknown": {}
+   }
+  }
+ ],
+ "configuration": {
+  "provider_config": {
+   "scaleway": {
+    "name": "scaleway",
+    "full_name": "registry.terraform.io/scaleway/scaleway",
+    "expressions": {
+     "region": {
+      "constant_value": "fr-par"
+     },
+     "zone": {
+      "constant_value": "fr-par-1"
+     }
+    }
+   }
+  },
+  "root_module": {
+   "resources": [
+    {
+     "address": "scaleway_block_volume.data",
+     "mode": "managed",
+     "type": "scaleway_block_volume",
+     "name": "data",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "iops": {
+       "constant_value": 15000
+      },
+      "size_in_gb": {
+       "constant_value": 100
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_container.api",
+     "mode": "managed",
+     "type": "scaleway_container",
+     "name": "api",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "cpu_limit": {
+       "constant_value": 1000
+      },
+      "image": {
+       "constant_value": "rg.fr-par.scw.cloud/x/api:latest"
+      },
+      "max_scale": {
+       "constant_value": 3
+      },
+      "memory_limit": {
+       "constant_value": 2048
+      },
+      "min_scale": {
+       "constant_value": 1
+      },
+      "namespace_id": {
+       "references": [
+        "scaleway_container_namespace.ns.id",
+        "scaleway_container_namespace.ns"
+       ]
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_container_namespace.ns",
+     "mode": "managed",
+     "type": "scaleway_container_namespace",
+     "name": "ns",
+     "provider_config_key": "scaleway",
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_instance_ip.web",
+     "mode": "managed",
+     "type": "scaleway_instance_ip",
+     "name": "web",
+     "provider_config_key": "scaleway",
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_instance_server.web",
+     "mode": "managed",
+     "type": "scaleway_instance_server",
+     "name": "web",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "image": {
+       "constant_value": "ubuntu_jammy"
+      },
+      "root_volume": [
+       {
+        "sbs_iops": {
+         "constant_value": 5000
+        },
+        "size_in_gb": {
+         "constant_value": 40
+        },
+        "volume_type": {
+         "constant_value": "sbs_volume"
+        }
+       }
+      ],
+      "type": {
+       "constant_value": "PRO2-S"
+      }
+     },
+     "schema_version": 0,
+     "count_expression": {
+      "constant_value": 2
+     }
+    },
+    {
+     "address": "scaleway_k8s_cluster.k8s",
+     "mode": "managed",
+     "type": "scaleway_k8s_cluster",
+     "name": "k8s",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "cni": {
+       "constant_value": "cilium"
+      },
+      "delete_additional_resources": {
+       "constant_value": true
+      },
+      "name": {
+       "constant_value": "k8s"
+      },
+      "private_network_id": {
+       "references": [
+        "scaleway_vpc_private_network.pn.id",
+        "scaleway_vpc_private_network.pn"
+       ]
+      },
+      "type": {
+       "constant_value": "kapsule-dedicated-4"
+      },
+      "version": {
+       "constant_value": "1.31.2"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_k8s_pool.default",
+     "mode": "managed",
+     "type": "scaleway_k8s_pool",
+     "name": "default",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "autoscaling": {
+       "constant_value": true
+      },
+      "cluster_id": {
+       "references": [
+        "scaleway_k8s_cluster.k8s.id",
+        "scaleway_k8s_cluster.k8s"
+       ]
+      },
+      "max_size": {
+       "constant_value": 6
+      },
+      "min_size": {
+       "constant_value": 3
+      },
+      "name": {
+       "constant_value": "default"
+      },
+      "node_type": {
+       "constant_value": "PRO2-XS"
+      },
+      "size": {
+       "constant_value": 3
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_lb.lb",
+     "mode": "managed",
+     "type": "scaleway_lb",
+     "name": "lb",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "ip_ids": {
+       "references": [
+        "scaleway_lb_ip.lb.id",
+        "scaleway_lb_ip.lb"
+       ]
+      },
+      "type": {
+       "constant_value": "LB-S"
+      }
+     },
+     "schema_version": 1
+    },
+    {
+     "address": "scaleway_lb_ip.lb",
+     "mode": "managed",
+     "type": "scaleway_lb_ip",
+     "name": "lb",
+     "provider_config_key": "scaleway",
+     "schema_version": 1
+    },
+    {
+     "address": "scaleway_mongodb_instance.mongo",
+     "mode": "managed",
+     "type": "scaleway_mongodb_instance",
+     "name": "mongo",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "name": {
+       "constant_value": "mongo"
+      },
+      "node_number": {
+       "constant_value": 1
+      },
+      "node_type": {
+       "constant_value": "MGDB-PLAY2-NANO"
+      },
+      "password": {
+       "constant_value": "Placeholder-N0t-A-Secret!"
+      },
+      "user_name": {
+       "constant_value": "admin"
+      },
+      "version": {
+       "constant_value": "7.0"
+      },
+      "volume_size_in_gb": {
+       "constant_value": 5
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_object_bucket.assets",
+     "mode": "managed",
+     "type": "scaleway_object_bucket",
+     "name": "assets",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "name": {
+       "constant_value": "assets-test-bucket-xyz"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_rdb_instance.db",
+     "mode": "managed",
+     "type": "scaleway_rdb_instance",
+     "name": "db",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "engine": {
+       "constant_value": "PostgreSQL-16"
+      },
+      "is_ha_cluster": {
+       "constant_value": true
+      },
+      "name": {
+       "constant_value": "db"
+      },
+      "node_type": {
+       "constant_value": "DB-PRO2-XXS"
+      },
+      "password": {
+       "constant_value": "Placeholder-N0t-A-Secret!"
+      },
+      "user_name": {
+       "constant_value": "admin"
+      },
+      "volume_size_in_gb": {
+       "constant_value": 50
+      },
+      "volume_type": {
+       "constant_value": "sbs_5k"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_rdb_read_replica.replica",
+     "mode": "managed",
+     "type": "scaleway_rdb_read_replica",
+     "name": "replica",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "instance_id": {
+       "references": [
+        "scaleway_rdb_instance.db.id",
+        "scaleway_rdb_instance.db"
+       ]
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_redis_cluster.cache",
+     "mode": "managed",
+     "type": "scaleway_redis_cluster",
+     "name": "cache",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "cluster_size": {
+       "constant_value": 1
+      },
+      "name": {
+       "constant_value": "cache"
+      },
+      "node_type": {
+       "constant_value": "RED1-MICRO"
+      },
+      "password": {
+       "constant_value": "Placeholder-N0t-A-Secret!"
+      },
+      "user_name": {
+       "constant_value": "admin"
+      },
+      "version": {
+       "constant_value": "7.2.5"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_vpc_private_network.pn",
+     "mode": "managed",
+     "type": "scaleway_vpc_private_network",
+     "name": "pn",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "name": {
+       "constant_value": "pn"
+      }
+     },
+     "schema_version": 1
+    },
+    {
+     "address": "scaleway_vpc_public_gateway.gw",
+     "mode": "managed",
+     "type": "scaleway_vpc_public_gateway",
+     "name": "gw",
+     "provider_config_key": "scaleway",
+     "expressions": {
+      "ip_id": {
+       "references": [
+        "scaleway_vpc_public_gateway_ip.gw.id",
+        "scaleway_vpc_public_gateway_ip.gw"
+       ]
+      },
+      "type": {
+       "constant_value": "VPC-GW-S"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "scaleway_vpc_public_gateway_ip.gw",
+     "mode": "managed",
+     "type": "scaleway_vpc_public_gateway_ip",
+     "name": "gw",
+     "provider_config_key": "scaleway",
+     "schema_version": 0
+    }
+   ]
+  }
+ }
+}
