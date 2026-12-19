@@ -1,18 +1,18 @@
 # scw-tfcost
 
-`scw-tfcost` estimates the monthly cost of the Scaleway resources in a Terraform or OpenTofu plan. It shows the cost of the full stack before and after the plan, and the cost change of each resource.
+`scw-tfcost` estimates the monthly cost of the Scaleway resources in a Terraform or OpenTofu plan. It shows the cost of the full stack before and after the plan, and the cost change of each resource in Euros.
 
 ## Where the prices come from
 
-The [Scaleway documentation](https://github.com/scaleway/docs-content) does not contain a full price list. It has prices for only a few products, for example Key Manager, Container Registry, and Cockpit. The tool therefore reads prices from the public Scaleway Product Catalog API:
+Prices are fetched from the public Scaleway Product Catalog API:
 
 ```
 GET https://api.scaleway.com/product-catalog/v2alpha1/public-catalog/products
 ```
 
-This endpoint does not need credentials. The catalog has about 5,800 SKUs (stock keeping units, one per product and location). The tool keeps a copy in `~/.cache/scw-tfcost/catalog.json` and downloads it again after 24 hours.
+The catalog has about 5,800 SKUs. The tool caches it in `~/.cache/scw-tfcost/catalog.json` for 24 hours.
 
-Most catalog prices are per hour. Storage prices are per GB per hour. The tool uses 730 hours for one month. Two prices in the documentation agree with this rule: a Key Manager key version costs €0.06 per month, and Container Registry storage costs €0.027 per GB per month. Prices do not include VAT.
+Most catalog prices are per hour. Storage prices are per GB per hour. The tool uses 730 hours for a standard month. Prices do not include VAT.
 
 ## Build
 
